@@ -3,45 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Eu Escolho Você</title>
+    <link rel="stylesheet" href="styles.css" class="rel">
 </head>
 <body>
 
-    <h1>Eu escolho você</h1>
-    <hr />
-    <p>Escolha o seu primeiro pokemon</p>
+    <nav>
 
-    <form name="formularioGeracao" action="">
+            <h1>Eu escolho você</h1>
+            <img src="images/pokebola.png" alt="pokebola vermelha de kanto">
+    
+    </nav>
 
-        <label for="geracao">Escolha a geração do seu inicial:</label>
-
-        <select name="geracao" id="geracaoEscolhida">
-            <option value="1">Kanto</option>
-            <option value="2">Johto</option>
-            <option value="3">Hoenn</option>
-            <option value="4">Sinnoh</option>
-            <option value="5">Unova</option>
-            <option value="6">Kalos</option>
-            <option value="7">Alola</option>
-            <option value="8">Galar</option>
-            <option value="9">Paldea</option>
-        </select>
+    <main>
 
 
-    </form>
+        <form name="formularioGeracao" class="form-iniciais" action="">
 
-    <section class="viewPkm">
+        
 
+            <select name="geracao" id="geracaoEscolhida">
+                <option value="1">Kanto</option>
+                <option value="2">Johto</option>
+                <option value="3">Hoenn</option>
+                <option value="4">Sinnoh</option>
+                <option value="5">Unova</option>
+                <option value="6">Kalos</option>
+                <option value="7">Alola</option>
+                <option value="8">Galar</option>
+                <option value="9">Paldea</option>
+            </select>
+
+
+
+
+            <div id="resultadoPkm"></div>
+             
+
+
+
+        </form>
+
+
+
+        <div class="btn-aparecer">
+
+        
         <button id="verPkm">Aparecer</button>
 
-        <div id="resultadosPkm">
-            <div id="resultadoPkm"></div>
-            <div id="resultadoPkm"></div>
-            <div id="resultadoPkm"></div>
-        </div>
 
-    </section>
 
+    </main>
+
+    
 
     <script src="script.js"></script>
 </body>

@@ -43,12 +43,14 @@ async function buscarIniciais() {
 
             resultado.innerHTML += `
                 <div>
-                    <h2>${pokemon.name}</h2>
 
-                    <img
-                        src="${pokemon.sprites.front_default}"
-                        alt="${pokemon.name}"
+                 <img
+                        src="${pokemon.sprites.versions["generation-v"]["black-white"]. animated.front_default}"
+                        class="pokemon-Sprite"
                     >
+                    <h2 class="pokemon-Nome">${pokemon.name}</h2>
+
+                   
                 </div>
             `;
 
