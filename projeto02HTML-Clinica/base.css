@@ -1,0 +1,102 @@
+:root {
+    --backgroundPrincipal: #CFE9DC;  
+    --backgroundSecundario: #12463A; 
+    --detalhes: #E4572E; 
+    --corFonte1: #CFE9DC; 
+    --corFonte2: #12463A; 
+    --extra: #F2B134; 
+}
+
+
+html, body {
+    margin: 0;
+}
+body {
+    background-color: var(--backgroundPrincipal);
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 100%;
+    display: flex;
+    margin: 0 auto;
+    background-color: var(--backgroundPrincipal)
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color:var(--backgroundSecundario);
+    padding: 10px 10px 0px;
+}
+
+.menu ul li {
+        list-style-type: none;
+}
+
+.menu ul li a {
+    text-decoration: none; 
+        color: var(--corFonte1);
+        font-size: 1rem;
+        padding-top: 10px;
+}
+
+.header {
+    background-color: var(--backgroundPrincipal);
+    min-height: 100px;
+    max-height: 150px;
+}
+
+.header img {
+    width:15%;
+    height: auto;
+
+}
+
+.content {
+    background-color: var(--backgroundPrincipal);
+    min-height: 300px;
+    padding: 20px;
+}
+.footer {
+    background-color: var(--detalhes);
+    min-height: 150px;
+    padding: 0px 20px;
+}
+
+
+.precos {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--corFonte2);
+}
+.precos th,
+.precos td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--corFonte1);
+}
+.precos thead th {
+  background:var(--backgroundSecundario); 
+  color: #fff;
+}
+.precos tbody tr:nth-child(even) { background: #F6FAF7; }
+.precos tbody tr:hover { background: #CFE9DC; }
+
+form {
+    display: flex;
+    flex-flow: column;
+    width: 40%;
+    gap: 3px;
+}
+
+.contato {
+
+    display: flex;
+    flex-flow: row;
+    gap: 20px;
+}
