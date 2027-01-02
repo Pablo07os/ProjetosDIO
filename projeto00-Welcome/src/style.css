@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+
+:root {
+    --backgroundPrincipal: #1C1C1F; 
+    --backgroundSecundario: #2A2A2F; 
+    --fontePrincipal: #F5F5F5; 
+    --fonteSegundaria: #B4B4BC; 
+    --corDetalhes: #FF6F61;  
+    --corExtra: #5CC8FF; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #1C1C1F;
+}
+
+/* header here  */
+
+header {
+    background-color: var(--backgroundPrincipal);
+    min-height: 20vh;
+    padding: 30px; 
+}
+
+nav {
+    display: flex;
+    flex-flow: row;
+    align-items: center; 
+    justify-content: space-between;
+    padding: 10px 60px;
+    object-fit: contain;
+}
+
+nav h1 {
+    font-weight: 700;
+    font-size: 2rem;
+    letter-spacing: 1.8px;
+    color: var(--corExtra);
+}
+
+nav ul {
+    display: flex;
+    flex-flow: row;
+    list-style-type: none;
+    gap: 1.4rem;
+}
+
+nav ul li {
+    font-size: 0.8rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--fontePrincipal);
+    transition: ease all 0.5s;
+}
+
+nav ul li a:hover{
+    transform: scale(1.5); 
+    color: var(--fonteSegundaria);
+
+
+}
+
+/* main here  */
+
+.welcome {
+    background-color: var(--backgroundSecundario);
+    display: flex;
+    flex-flow: row;
+    min-height: 80vh;
+    align-items: center;
+    
+
+}
+
+.welcomeLeft{
+    display: flex;
+    flex-direction: column;
+    background-color:var(--backgroundSecundario);
+    width: 60%;
+    min-height: 70vh;
+    padding: 50px;
+    gap: 20px;
+    align-items: start;
+    justify-content: center;
+
+
+
+}
+
+.welcomeLeft h2 {
+    letter-spacing: 0.079rem;
+    color: var(--fontePrincipal);
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.welcomeLeft p {
+    line-height: 1.5;
+    color: var(--fonteSegundaria);
+    padding-right: 50px;
+    font-size: 0.8rem;
+
+}
+
+.welcomeLeft pre {
+    margin-top: 40px;
+    color: var(--fonteSegundaria);
+    font-size: 0.8rem;
+
+}
+
+.welcomeRight {
+    display: flex;
+    flex-flow: column;
+    width: 40%;
+    min-height: 70vh;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 20px;
+}
+
+.welcomeRight h2 {
+    font-family: 'Poppins', 'Times New Roman', Times, serif;
+    color: var(--fontePrincipal);
+    letter-spacing: 0.1rem;
+    font-size: 1rem;
+
+}
+
+.welcomeRight img {
+    width: 100px;
+    height: 150px;
+}
+
+.welcomeRight audio {
+    background-color: var(--corDetalhes);
+    font-size: 1rem;
+    color: var(--fonteSegundaria);
+    width: 90%;
+    border-radius: 2%;
+    box-shadow: 6px 10px 0px var(--backgroundPrincipal);
+}
+
+/* projetos here */
+
+
+.subtitulo {
+    background-color: var(--backgroundPrincipal);
+    color: var(--fontePrincipal);
+    min-height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.subtitulo h2 {
+    letter-spacing: 0.079rem;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.projetos {
+    display: flex;
+    flex-flow: row;
+    min-height: 90vh;
+    /* background-color: cyan; */
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.projetoCard{
+    background-color: var(--backgroundSecundario);
+    width: 20%;
+    min-height: 60vh;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    transition: all .4s;
+    cursor: pointer;
+
+}
+
+.projetoCard:hover{
+    background-color: var(--backgroundPrincipal);
+    transition: all .4s;
+    transform: scaleX(1.024);
+
+}
+
+
+
+.barraSup{
+    background-color: var(--backgroundSecundario);
+    min-height: 2vh;
+    width: 100% ;
+    box-shadow: 0px 0px 15px var(--backgroundPrincipal);
+}
+
+.projetoCard img {
+    width:  50%;
+    min-height: 44vh;
+    object-fit: contain;
+    align-items: center;
+    justify-content: center;
+}
+
+.projetosCardDescricao{
+    min-height: 16vh;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 15px;
+}
+
+.projetosCardDescricao h3 {
+    text-align: center;
+    font-size: 0.9rem;
+    letter-spacing: 0.019rem;
+    color: var(--fonteSegundaria);
+}
+
+.projetosCardDescricao p {
+    text-align: center;
+    font-size: 0.7rem;
+    letter-spacing: 0.049rem;
+    color: var(--fonteSegundaria);
+}
+
+.projetosCardDescricao audio {
+    background-color: var(--corExtra);
+    width: 100%;
+
+}
+
+/* carreira here  */
+
+.carreira {
+    background-color: var(--backgroundSecundario);
+    min-height: 90vh;
+    display: flex;
+    flex-flow:  row wrap;
+
+}
+
+.subtituloCarreira {
+    background-color: var(--backgroundSecundario);
+    color: var(--fontePrincipal);
+    min-height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.subtituloCarreira h2 {
+    letter-spacing: 0.079rem;
+    font-weight: 600;
+    font-size: 1.2rem;
+
+}
+
+.carreiraLeft{
+    width: 45%;
+    /* background-color: yellow; */
+    display: flex;
+    flex-flow: column;
+    align-items: start;
+    justify-content: center;
+    padding-left: 55px;
+}
+
+.carreiraLeft h2{
+    color: var(--fonteSegundaria);
+        font-size: 0.8rem;
+
+}
+
+.carreiraLeft p{
+    color: var(--corDetalhes);
+    margin-bottom: 50px;
+    font-size: 0.7rem;
+
+}
+
+.carreiraRight{
+        /* background-color: yellow; */
+        width: 55%;
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+}
+
+.cardCarreira {
+    width: 40%;
+    min-height: 55vh; 
+    background-color: var(--fontePrincipal); 
+    border-radius: 15%;
+    display: none;
+}
+
+.cardCarreira.ativo{
+    display: flex;
+    flex-flow: column;
+}
+
+#Etec{
+    background-color: rgb(165, 30, 30);
+}
+
+#Fatec {
+    background-color: rgb(11, 51, 51);
+}
+
+#DIO {
+    background-color: purple;
+}
+
+#Motiva {
+    background-color: blueviolet;
+}
+
+.cardCarreira img {
+    width: 100%;
+    min-height: 40vh;
+    object-fit: contain;
+    background-color: #fff;
+}
+
+.carreiraDescricao{
+    background-color: var(--backgroundSecundario);
+    min-height: 17vh;
+    border-radius: 5%;
+    padding: 10px;
+    color: var(--fontePrincipal);
+    font-size: 0.7rem;
+
+}
+
+.btnMudar {
+    padding: 10px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 6%;
+    background-color: var(--corExtra);
+    color: var(--backgroundPrincipal);
+    transition: all .5s;
+
+}
+
+.btnMudar:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
